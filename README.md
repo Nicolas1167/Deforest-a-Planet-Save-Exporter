@@ -13,7 +13,7 @@ This manual installation is available while the Chrome Web Store submission is u
 1. Download the extension ZIP above. In File Explorer, right-click it and choose **Extract All**. Keep the extracted folder somewhere permanent.
 2. Use the **same browser and profile** where you played. Paste `chrome://extensions` in Chrome's address bar or `edge://extensions` in Edge's.
 3. Turn on **Developer mode** and click **Load unpacked**.
-4. Select the extracted folder containing `manifest.json`. If you see another folder inside, open it first. Select the folder, not the ZIP or the file.
+4. Select the extracted folder containing `manifest.json`. Select the folder, not the ZIP or the file.
 5. Open the puzzle-piece menu and look for **Save Exporter for Deforest a Planet**.
 
 ## 2. Download your itch.io save
@@ -25,19 +25,17 @@ This manual installation is available while the Chrome Web Store submission is u
 ## 3. Import into Steam on Windows
 
 1. If you have never launched the Steam edition, run it once so it creates a save. Quit the game and wait for Steam Cloud to finish syncing if enabled.
-2. Press **Windows + E**, paste this path into the address bar and press **Enter**.
+2. Open File Explorer (**Windows + E**) or the Run dialog (**Windows + R**, or search for **Run** in the Start menu). Paste the following path into the address bar or the Run box and press **Enter**.
 
-   ```text
-   %USERPROFILE%\AppData\LocalLow\Venusian Games\Deforest a Planet\
-   ```
+   `%USERPROFILE%\AppData\LocalLow\Venusian Games\Deforest a Planet\`
 
 3. Show file name extensions in File Explorer. **Stop if the Steam save has a different number.** Copy `deforest-save-11.json` and `deforest-save-11.json.bak` (if present) to a separate backup folder. Verify the copies before continuing.
-4. Copy the downloaded save into the game folder as `deforest-save-11.json`. Remove any download suffix such as ` (1)`. Make a second copy of the imported file there named `deforest-save-11.json.bak` so both files contain the same progress.
+4. Copy the downloaded save into the game folder as `deforest-save-11.json`. Remove any download suffix such as ` (1)`. **Optional:** Make a second copy of the imported file there named `deforest-save-11.json.bak` so both files contain the same progress.
 5. Launch through Steam. Check your planet and upgrades before continuing. If Steam shows a sync conflict, pause and verify which copy you want before choosing.
 
 ## Restore your original Steam save
 
-Quit the game and wait for synchronization to finish. Move both imported files out of the game folder. Copy the original files back from your backup, keeping their exact names. Relaunch through Steam and check your progress.
+Quit the game and wait for synchronization to finish. Move the current save and its .bak file (if present) out of the game folder. Copy the original files back from your backup, keeping their exact names. Relaunch through Steam and check your progress.
 
 ## Troubleshooting
 
@@ -59,7 +57,6 @@ This unofficial community tool was developed with AI assistance and tested manua
 For bug reports, include your browser, game versions and the exact error message. **Keep your save files private.** They contain device identifiers.
 
 To inspect or test the source, load the [extension folder](Deforest-a-Planet-Save-Exporter-Extension-1.1.0) unpacked. No build step is required.
-
 
 ## License
 
