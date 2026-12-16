@@ -12,11 +12,11 @@ Choose where you played **Deforest a Planet**. Both routes transfer progress to 
 
 ## Android to PC
 
-1. Save and close the game on Android. Open [the exporter](https://deforest.ism-tools.com/) in desktop Chrome or Edge. No browser extension is needed.
+1. Save and close the game on Android. Open [the exporter](https://deforest.ism-tools.com/) in desktop Chrome or Edge. Use your PC for this step. The USB picker on the phone cannot select the phone itself. No browser extension is needed.
 2. Enable USB debugging in Android Developer options. Connect your unlocked phone to a trusted PC with a USB data cable.
 3. Click **Connect device**, select your phone and approve the debugging prompt. Click **Find save files**.
 4. Download `deforest-save-11.json` and its `.bak` if available. Disconnect and turn off USB debugging.
-5. Follow [the Android import instructions](https://deforest.ism-tools.com/#import). Keep Steam Cloud off during the test and verify your planet and progress before turning it back on.
+5. Follow [the Android import instructions](https://deforest.ism-tools.com/#import). Launch the game and verify your planet and progress.
 
 The exporter reads only those two files from `Android/data/com.venusiangames.deforestaplanet/files/`. It does not upload or convert them. **Compatibility across versions is unconfirmed.** Keep the Android originals and a separate copy of your entire Steam save folder.
 
