@@ -1,0 +1,64 @@
+:root {
+  color-scheme: dark;
+  --background: #10191a;
+  --surface: #192728;
+  --border: #3a5050;
+  --text: #f3f8f5;
+  --muted: #bbcdca;
+  --accent: #a5ebbc;
+  --accent-text: #102c22;
+  --warning: #ffdb9c;
+  font: 15px/1.55 system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; color: var(--text); background: var(--background); }
+body.popup { width: 360px; }
+.panel {
+  padding: 22px;
+  border-top: 3px solid var(--accent);
+  background: radial-gradient(ellipse at top left, #243a36, transparent 70%);
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand img { border-radius: 12px; }
+h1 { margin: 0; font-size: 1.37rem; line-height: 1.2; letter-spacing: -.025em; }
+.brand p { margin: 3px 0 0; color: var(--muted); font-size: .88rem; }
+.flow { display: flex; align-items: center; gap: 10px; margin: 20px 0 12px; color: var(--muted); }
+.flow span[aria-hidden] { color: var(--accent); }
+.status {
+  min-height: 64px;
+  margin: 0 0 12px;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+  font-size: .89rem;
+}
+.status[data-state="error"] { border-color: #9b7542; color: var(--warning); }
+.status[data-state="success"] { border-color: #608d72; color: var(--accent); }
+button, .button {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 9px;
+  padding: 11px 14px;
+  background: var(--accent);
+  color: var(--accent-text);
+  font: inherit;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:disabled { opacity: .7; cursor: wait; }
+button:hover:not(:disabled), .button:hover { background: #c3ffd3; }
+a { color: var(--accent); text-underline-offset: .22em; }
+:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+footer { display: flex; justify-content: space-between; margin-top: 16px; font-size: .83rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.guide { width: min(100% - 40px, 690px); margin: 50px auto; }
+.guide h1 { font-size: 2.15rem; }
+.guide h2 { margin-top: 1.6em; font-size: 1.17rem; }
+.guide li { padding-left: .3rem; margin: .65rem 0; }
+.guide p, .guide li { color: var(--muted); }
+code { padding: .1em .3em; border-radius: 4px; background: var(--surface); color: var(--text); overflow-wrap: anywhere; }

@@ -1,0 +1,68 @@
+# Save Exporter for Deforest a Planet
+
+Move your [itch.io game](https://venusian-games.itch.io/deforest-a-planet) to **Steam on Windows** using Chrome or Microsoft Edge. The extension downloads a copy of your browser save. You choose when to put it in the Steam folder.
+
+**[Download the extension ZIP](https://github.com/Nicolas1167/Deforest-a-Planet-Save-Exporter/releases/latest/download/Deforest-a-Planet-Save-Exporter.zip)** | [Report a problem](https://github.com/Nicolas1167/Deforest-a-Planet-Save-Exporter/issues)
+
+> **Back up your Steam save first.** Importing replaces your Steam progress. The two games cannot be merged. Your itch.io save stays in your browser.
+
+## 1. Install in Chrome or Edge
+
+This manual installation is available while the Chrome Web Store submission is under review.
+
+1. Download the extension ZIP above. In File Explorer, right-click it and choose **Extract All**. Keep the extracted folder somewhere permanent.
+2. Use the **same browser and profile** where you played. Paste `chrome://extensions` in Chrome's address bar or `edge://extensions` in Edge's.
+3. Turn on **Developer mode** and click **Load unpacked**.
+4. Select the extracted folder containing `manifest.json`. If you see another folder inside, open it first. Select the folder, not the ZIP or the file.
+5. Open the puzzle-piece menu and look for **Save Exporter for Deforest a Planet**.
+
+## 2. Download your itch.io save
+
+1. Open [Deforest a Planet on itch.io](https://venusian-games.itch.io/deforest-a-planet). Start the game, confirm your progress and let it autosave.
+2. Keep that tab active. Open the extension and click **Download save**.
+3. Check the planet number in the popup. Find `deforest-save-11.json` in your downloads. Keep a copy outside the Steam folder.
+
+## 3. Import into Steam on Windows
+
+1. If you have never launched the Steam edition, run it once so it creates a save. Quit the game and wait for Steam Cloud to finish syncing if enabled.
+2. Press **Windows + E**, paste this path into the address bar and press **Enter**.
+
+   ```text
+   %USERPROFILE%\AppData\LocalLow\Venusian Games\Deforest a Planet\
+   ```
+
+3. Show file name extensions in File Explorer. **Stop if the Steam save has a different number.** Copy `deforest-save-11.json` and `deforest-save-11.json.bak` (if present) to a separate backup folder. Verify the copies before continuing.
+4. Copy the downloaded save into the game folder as `deforest-save-11.json`. Remove any download suffix such as ` (1)`. Make a second copy of the imported file there named `deforest-save-11.json.bak` so both files contain the same progress.
+5. Launch through Steam. Check your planet and upgrades before continuing. If Steam shows a sync conflict, pause and verify which copy you want before choosing.
+
+## Restore your original Steam save
+
+Quit the game and wait for synchronization to finish. Move both imported files out of the game folder. Copy the original files back from your backup, keeping their exact names. Relaunch through Steam and check your progress.
+
+## Troubleshooting
+
+- **No save found?** Check the browser profile and wait for an autosave. Do not clear site data. Doing so could erase your browser progress.
+- **Can't read the game tab?** Check the extension's site access, reload itch.io and start the game again.
+- **Unsupported format?** Version 1.1.0 checks for save version 9, epoch 11. Renaming a different save cannot convert it.
+- **Finished transferring?** You can remove the extension from the extensions page. Manual installs do not update automatically.
+
+## Compatibility and privacy
+
+Tested on Windows from **itch.io V1.1.8P to Steam V1.2.3P** with Steam Cloud enabled. The downloaded cloud copy matched the imported local save after two exits. Restoring the original Steam progression and syncing it back to Steam Cloud also worked. Advanced itch.io saves and conflicts across multiple devices remain untested.
+
+The extension uses browser scripting and navigation permissions to locate the embedded game on `venusian-games.itch.io` and `html-classic.itch.zone`. When you click **Download save**, it reads one local storage entry, checks the format and downloads the original JSON. It has no analytics or upload service. [Read the privacy policy](Deforest-a-Planet-Save-Exporter-Extension-1.1.0/privacy.html).
+
+## Project notes
+
+This unofficial community tool was developed with AI assistance and tested manually. Use it at your own risk. Game updates may break compatibility. I plan to maintain it until the developer provides a built-in transfer option or the tool is no longer needed.
+
+For bug reports, include your browser, game versions and the exact error message. **Keep your save files private.** They contain device identifiers.
+
+To inspect or test the source, load the [extension folder](Deforest-a-Planet-Save-Exporter-Extension-1.1.0) unpacked. No build step is required.
+
+
+## License
+
+[GNU General Public License v3.0 only](LICENSE) (GPL-3.0-only). Copyright (c) 2026 Nicolas1167.
+
+You may use, modify and redistribute the extension under GPLv3. If you distribute a modified version, keep the license and copyright notices, identify your changes and provide the corresponding source under GPLv3. The game itself is not included.

@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Save Exporter for Deforest a Planet",
+  "version": "1.1.0",
+  "description": "Download your Deforest a Planet itch.io progress for the Windows Steam edition. Unofficial, local-only tool.",
+  "permissions": ["scripting", "webNavigation"],
+  "host_permissions": [
+    "https://venusian-games.itch.io/*",
+    "https://html-classic.itch.zone/*"
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "Save Exporter for Deforest a Planet",
+    "default_popup": "popup.html",
+    "default_icon": {"16": "icons/16.png", "32": "icons/32.png"}
+  }
+}
