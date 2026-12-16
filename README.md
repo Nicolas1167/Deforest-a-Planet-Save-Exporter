@@ -1,14 +1,16 @@
-# Deforest a Planet · Save tools
+# Deforest a Planet | Save Exporter
 
-[Open the tools website](https://deforest.ism-tools.com/) · [View the game on Steam](https://store.steampowered.com/app/5326060/)
+**[Download the browser extension](https://github.com/Nicolas1167/Deforest-a-Planet-Save-Exporter/releases/latest/download/Deforest-a-Planet-Save-Exporter.zip)** &nbsp; / &nbsp; [Open Android USB](https://deforest.ism-tools.com/) &nbsp; / &nbsp; [Game on Steam](https://store.steampowered.com/app/5326060/)
 
-Choose where you played **Deforest a Planet**. Both routes transfer progress to Steam on Windows. Back up your PC save first. Progress cannot be merged.
+Take a copy of your progress to Steam on Windows. This is the **manual route** for players who want to manage their own files.
 
-| Starting point | Tool | Availability |
-| --- | --- | --- |
-| Android phone | [Android to PC Save Exporter](https://deforest.ism-tools.com/#requirements) | Public beta · USB |
-| itch.io | [Browser extension](#itchio-to-pc) | Manual install · Chrome or Edge |
-| Downloaded save | [Windows Save Importer](https://deforest.ism-tools.com/windows.html) | Planned · use the manual steps below for now |
+> **Want guided transfers, backups and restores?** [Windows Save Manager](https://github.com/Nicolas1167/Deforest-Win-App) includes the itch.io extension, opens the Android exporter and handles the Steam files for you.
+
+| Where you played | How to get your save |
+| --- | --- |
+| [itch.io](#itchio-to-pc) | Use the extension in the Chrome or Edge profile where you played. |
+| [Android](#android-to-pc) | Connect your phone to a PC by USB. No extension required. |
+| [Already have a file](#3-import-into-steam-on-windows) | Back up your Steam folder and follow the manual import steps. |
 
 ## Android to PC
 
@@ -30,7 +32,7 @@ Move your [itch.io game](https://venusian-games.itch.io/deforest-a-planet) to **
 
 ### 1. Install in Chrome or Edge
 
-This manual installation is available while the Chrome Web Store submission is under review.
+> **Temporary manual setup** &mdash; Google is reviewing the Chrome Web Store submission. Approval can take several weeks. Until then, use the GitHub ZIP below.
 
 1. Download the extension ZIP above. In File Explorer, right-click it and choose **Extract All**. Keep the extracted folder somewhere permanent.
 2. Use the **same browser and profile** where you played. Paste `chrome://extensions` in Chrome's address bar or `edge://extensions` in Edge's.
@@ -79,10 +81,6 @@ This unofficial community tool was developed with AI assistance and tested manua
 For bug reports, include your browser, game versions and the exact error message. **Keep your save files private.** They contain device identifiers.
 
 To inspect or test the source, load the [extension folder](Deforest-a-Planet-Save-Exporter-Extension-1.1.0) unpacked. No build step is required.
-
-## Planned Windows Save Importer
-
-Place `deforest-save-11.json` beside the script and double-click it with the game closed. The planned script will validate the file, back up the existing saves, replace the main save and verify the copy before showing the backup location. The goal is to use built-in Windows tools with no separate installation.
 
 ## License
 
