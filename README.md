@@ -14,7 +14,9 @@ Take a copy of your progress to Steam on Windows. This is the **manual route** f
 
 **v1.2.0** | [SHA-256 and release notes](https://github.com/Nicolas1167/Deforest-a-Planet-Save-Exporter/releases/latest) | [Help](https://deforest.ism-tools.com/support.html)
 
-<!-- extension-preview -->
+| 1. Open the itch.io game | 2. Wait for autosave, then download |
+| --- | --- |
+| ![Open the itch.io game with Save Exporter](docs/images/exporter-open.png) | ![Download save with Save Exporter](docs/images/exporter.png) |
 
 ## Android to PC
 
