@@ -1,0 +1,16 @@
+:root{color-scheme:dark;font:15px/1.5 "Segoe UI",system-ui,sans-serif;color:#f5f8ff;background:#090f1b}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:radial-gradient(ellipse at 90% 5%,#16384a 0,transparent 54%)}.popup{width:384px}.panel{padding:22px 24px 16px}
+.brand{background:url(grove.svg) no-repeat right center/116px auto;min-height:102px;display:grid;align-content:center}
+.brand p,.tag{margin:0 0 6px;color:#83edbf;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:11px}
+h1{line-height:1.04;letter-spacing:-.045em;margin:0;font-size:34px}h1 span{color:#83edbf}
+.flow,.status{margin:0;background:#141f31;border:1px solid #29394c;padding:15px 18px}
+.flow{display:flex;align-items:center;gap:14px;font-size:14px;border-radius:16px 16px 0 0;margin-top:18px;font-weight:600}
+.flow [aria-hidden]{color:#83edbf;font-size:18px;margin-right:auto}
+.status{font-size:14px;color:#bdccdc;border-radius:0 0 16px 16px;border-top:none;min-height:74px;overflow-wrap:anywhere}
+.status[data-state=error]{color:#ffcf99}.status[data-state=success]{color:#83edbf}
+button,.button{display:block;width:100%;margin:16px 0 10px;background:#83edbf;color:#09231f;text-align:center;border:0;border-radius:12px;cursor:pointer;font:700 16px/1.3 "Segoe UI",sans-serif;padding:14px;text-decoration:none}
+button:hover,.button:hover{background:#affbd9}button:disabled{opacity:.6;cursor:wait}
+a{color:#83edbf;text-underline-offset:3px}footer{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:#9db2c7;padding-top:10px}
+:focus-visible{outline:3px solid #ffd38a;outline-offset:3px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.guide{max-width:760px;margin:auto;padding:48px 6% 65px}.guide:before{content:"";display:block;width:120px;height:90px;background:url(grove.svg) center/contain no-repeat;margin-bottom:15px}
+.guide h2{color:#83edbf;margin-top:30px;font-size:21px}.guide li,.guide p{color:#bdccdc;margin:14px 0}.guide ol{padding:15px 30px 15px 44px;background:#131f31;border:1px solid #29394c;border-radius:18px}li::marker{color:#83edbf}code{overflow-wrap:anywhere;color:white}

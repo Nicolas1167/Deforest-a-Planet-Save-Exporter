@@ -4,3 +4,5 @@
 deforest-save-*.json
 Thumbs.db
 Desktop.ini
+
+/store-*/

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Save Exporter for Deforest a Planet",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Download your Deforest a Planet itch.io progress for the Windows Steam edition. Unofficial, local-only tool.",
   "permissions": ["scripting", "webNavigation"],
   "host_permissions": [

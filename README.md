@@ -1,6 +1,6 @@
 # Deforest a Planet | Save Exporter
 
-**[Download the browser extension](https://github.com/Nicolas1167/Deforest-a-Planet-Save-Exporter/releases/latest/download/Deforest-a-Planet-Save-Exporter.zip)** &nbsp; / &nbsp; [Open Android USB](https://deforest.ism-tools.com/) &nbsp; / &nbsp; [Game on Steam](https://store.steampowered.com/app/5326060/)
+**[Download the browser extension](https://github.com/Nicolas1167/Deforest-a-Planet-Save-Exporter/releases/latest/download/Deforest-a-Planet-Save-Exporter.zip)** &nbsp; / &nbsp; [Open Android USB](https://deforest.ism-tools.com/android.html) &nbsp; / &nbsp; [Game on Steam](https://store.steampowered.com/app/5326060/)
 
 Take a copy of your progress to Steam on Windows. This is the **manual route** for players who want to manage their own files.
 
@@ -12,13 +12,17 @@ Take a copy of your progress to Steam on Windows. This is the **manual route** f
 | [Android](#android-to-pc) | Connect your phone to a PC by USB. No extension required. |
 | [Already have a file](#3-import-into-steam-on-windows) | Back up your Steam folder and follow the manual import steps. |
 
+**v1.2.0** | [SHA-256 and release notes](https://github.com/Nicolas1167/Deforest-a-Planet-Save-Exporter/releases/latest) | [Help](https://deforest.ism-tools.com/support.html)
+
+<!-- extension-preview -->
+
 ## Android to PC
 
-1. Save and close the game on Android. Open [the exporter](https://deforest.ism-tools.com/) in desktop Chrome or Edge. Use your PC for this step. The USB picker on the phone cannot select the phone itself. No browser extension is needed.
+1. Save and close the game on Android. Open [the exporter](https://deforest.ism-tools.com/android.html) in desktop Chrome or Edge. Use your PC for this step. The USB picker on the phone cannot select the phone itself. No browser extension is needed.
 2. Enable USB debugging in Android Developer options. Connect your unlocked phone to a trusted PC with a USB data cable.
 3. Click **Connect device**, select your phone and approve the debugging prompt. Click **Find save files**.
 4. Download `deforest-save-11.json` and its `.bak` if available. Disconnect and turn off USB debugging.
-5. Follow [the Android import instructions](https://deforest.ism-tools.com/#import). Launch the game and verify your planet and progress.
+5. Follow [the Android import instructions](https://deforest.ism-tools.com/android.html#import). Launch the game and verify your planet and progress.
 
 The exporter reads only those two files from `Android/data/com.venusiangames.deforestaplanet/files/`. It does not upload or convert them. **Compatibility across versions is unconfirmed.** Keep the Android originals and a separate copy of your entire Steam save folder.
 
@@ -32,7 +36,7 @@ Move your [itch.io game](https://venusian-games.itch.io/deforest-a-planet) to **
 
 ### 1. Install in Chrome or Edge
 
-> **Temporary manual setup** &mdash; Google is reviewing the Chrome Web Store submission. Approval can take several weeks. Until then, use the GitHub ZIP below.
+> **Temporary manual setup** &mdash; Use the GitHub package until a Chrome Web Store link is available.
 
 1. Download the extension ZIP above. In File Explorer, right-click it and choose **Extract All**. Keep the extracted folder somewhere permanent.
 2. Use the **same browser and profile** where you played. Paste `chrome://extensions` in Chrome's address bar or `edge://extensions` in Edge's.
@@ -65,14 +69,14 @@ Quit the game and wait for synchronization to finish. Move the current save and 
 
 - **No save found?** Check the browser profile and wait for an autosave. Do not clear site data. Doing so could erase your browser progress.
 - **Can't read the game tab?** Check the extension's site access, reload itch.io and start the game again.
-- **Unsupported format?** Version 1.1.0 checks for save version 9, epoch 11. Renaming a different save cannot convert it.
+- **Unsupported format?** Version 1.2.0 checks for save version 9, epoch 11. Renaming a different save cannot convert it.
 - **Finished transferring?** You can remove the extension from the extensions page. Manual installs do not update automatically.
 
 ## Compatibility and privacy
 
 Tested on Windows from **itch.io V1.1.8P to Steam V1.2.3P** with Steam Cloud enabled. The downloaded cloud copy matched the imported local save after two exits. Restoring the original Steam progression and syncing it back to Steam Cloud also worked. Advanced itch.io saves and conflicts across multiple devices remain untested.
 
-The extension uses browser scripting and navigation permissions to locate the embedded game on `venusian-games.itch.io` and `html-classic.itch.zone`. When you click **Download save**, it reads one local storage entry, checks the format and downloads the original JSON. It has no analytics or upload service. [Read the privacy policy](Deforest-a-Planet-Save-Exporter-Extension-1.1.0/privacy.html).
+The extension uses browser scripting and navigation permissions to locate the embedded game on `venusian-games.itch.io` and `html-classic.itch.zone`. When you click **Download save**, it reads one local storage entry, checks the format and downloads the original JSON. It has no analytics or upload service. [Read the privacy policy](https://deforest.ism-tools.com/privacy.html#extension).
 
 ## Project notes
 
@@ -80,7 +84,7 @@ This unofficial community tool was developed with AI assistance and tested manua
 
 For bug reports, include your browser, game versions and the exact error message. **Keep your save files private.** They contain device identifiers.
 
-To inspect or test the source, load the [extension folder](Deforest-a-Planet-Save-Exporter-Extension-1.1.0) unpacked. No build step is required.
+To inspect or test the source, load the [extension folder](Deforest-a-Planet-Save-Exporter-Extension-1.2.0) unpacked. No build step is required.
 
 ## License
 
